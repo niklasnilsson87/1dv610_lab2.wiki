@@ -33,7 +33,7 @@ A user is authenticated. Ex. [UC1 Authenticate User](https://github.com/niklasni
 * 3c. User wants to edit another run.
    * 1. Step 2 in main scenario.
 
-# UC1 Delete Run
+# UC3 Delete Run
 ## Preconditions
 * A user is authenticated. Ex. [UC1 Authenticate User](https://github.com/niklasnilsson87/1dv610_lab2/wiki/Use-Case-for-Login)
 * A user has added a run UC1 Add Run

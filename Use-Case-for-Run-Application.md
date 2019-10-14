@@ -14,6 +14,8 @@ A user is authenticated. Ex. [UC1 Authenticate User](https://github.com/niklasni
 * 3b. User cancels the new run.
    * 1. The system presents a table with runs.
 
+***
+
 # UC2 Edit Run
 ## Preconditions
 * A user is authenticated. Ex. [UC1 Authenticate User](https://github.com/niklasnilsson87/1dv610_lab2/wiki/Use-Case-for-Login)
@@ -32,6 +34,8 @@ A user is authenticated. Ex. [UC1 Authenticate User](https://github.com/niklasni
    * 1. Step 2 in UC1.
 * 3c. User wants to edit another run.
    * 1. Step 2 in main scenario.
+
+***
 
 # UC3 Delete Run
 ## Preconditions

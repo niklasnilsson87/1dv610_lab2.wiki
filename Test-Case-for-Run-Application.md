@@ -147,7 +147,7 @@
 
 ### Input:
  * Test case 1.2.
- * Enter a Distance "<script>10</script>", enter Time as "00:00:00" and enter Date as "2019-01-01".
+ * Enter a Distance "<script>10</script>", enter Time as "<script>00:00:00</script>" and enter Date as "2019-01-01".
  * Press "Add Run".
 
 ### Output:

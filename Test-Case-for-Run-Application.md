@@ -287,3 +287,32 @@
  * Feedback "Successfully updated a run" is shown.
  * A table header with text "Distance", "Time", "Pace", "Date", "Actions" is shown.
  * A row with your run is presented with "Distance" value of "42 km", "Time" value of "04:00:00", "Pace" value of "5:42 min/km", "Date" value of "2019-11-15" and "Actions" has value of two buttons "Delete", "Edit".
+  
+***  
+
+## Test Case 4 [UC3 for Run Application](https://github.com/niklasnilsson87/1dv610_lab2/wiki/Use-Case-for-Run-Application) Delete Run
+
+## Test Case 4.1: Successfully delete run 
+
+### Input:
+ * Test case 2.11.
+ * Test case 2.12.
+ * Press "Delete" button on the first row.
+
+## Output:
+ * A button "Create new run" is shown.
+ * Feedback "Successfully deleted run" is shown.
+ * A table header with text "Distance", "Time", "Pace", "Date", "Actions" is shown.
+ * A row with your run is presented with "Distance" value of "10 km", "Time" value of "01:00:00", "Pace" value of "6:00 min/km", "Date" value of "2019-01-01" and "Actions" has value of two buttons "Delete", "Edit".
+
+## Test Case 4.2: Make sure run is deleted 
+
+### Input:
+ * Test case 4.1.
+ * Press "logout".
+ * [Test Case 1.7](https://github.com/niklasnilsson87/1dv610_lab2/wiki/Test-Case-for-Login) from Test Case for Login.
+
+## Output:
+ * A button "Create new run" is shown.
+ * A table header with text "Distance", "Time", "Pace", "Date", "Actions" is shown.
+ * One row with your run is presented with "Distance" value of "10 km", "Time" value of "01:00:00", "Pace" value of "6:00 min/km", "Date" value of "2019-01-01" and "Actions" has value of two buttons "Delete", "Edit".

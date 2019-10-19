@@ -303,7 +303,7 @@
  * A button "Create new run" is shown.
  * Feedback "Successfully deleted run" is shown.
  * A table header with text "Distance", "Time", "Pace", "Date", "Actions" is shown.
- * A row with your run is presented with "Distance" value of "10 km", "Time" value of "01:00:00", "Pace" value of "6:00 min/km", "Date" value of "2019-01-01" and "Actions" has value of two buttons "Delete", "Edit".
+ * One row with your run is presented with "Distance" value of "10 km", "Time" value of "01:00:00", "Pace" value of "6:00 min/km", "Date" value of "2019-01-01" and "Actions" has value of two buttons "Delete", "Edit".
 
 ## Test Case 4.2: Make sure run is deleted 
 
